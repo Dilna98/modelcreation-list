@@ -1,0 +1,27 @@
+﻿@model IEnumerable<student>;
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div>
+    <table class="table table-striped">
+        <tr>
+            <th>student id</th>
+            <th>name</th>
+            <th>marks</th>
+        </tr>
+        @foreach(var stu in Model)
+        {
+            <tr>
+                <td>@stu.id</td>
+                <td>@stu.name</td>
+                <td>@stu.marks</td>
+            </tr>
+        }
+
+    </table>
+    @* <p>@Model.id</p>
+    <p>@Model.name</p>
+    <p>@Model.marks</p> *@
+</div>
+
+
